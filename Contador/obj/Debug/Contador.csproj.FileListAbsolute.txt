@@ -1,0 +1,11 @@
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\bin\Debug\Contador.exe.config
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\bin\Debug\Contador.exe
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\bin\Debug\Contador.pdb
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\obj\Debug\Contador.csproj.AssemblyReference.cache
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\obj\Debug\Contador.Form1.resources
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\obj\Debug\Contador.Properties.Resources.resources
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\obj\Debug\Contador.csproj.GenerateResource.cache
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\obj\Debug\Contador.csproj.CoreCompileInputs.cache
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\obj\Debug\Contador.exe
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\obj\Debug\Contador.pdb
+C:\Users\Erick\OneDrive\Desktop\ejercicios progra\Contador\Contador\obj\Debug\Contador.exe.config
